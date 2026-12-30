@@ -33,12 +33,12 @@ export default function CreateFamily({ onFamilyCreated }) {
 
   function handleDemoData() {
     useFamilyStore.setState({ family: null, members: [] });
-    useHealthStore.setState({ healthData: {} }, true);
-    useFinanceStore.setState({ income: [], expenses: [], budget: { total: 0, categories: {} }, assets: [], liabilities: [], goals: [] }, true);
-    useEducationStore.setState({ educationData: {} }, true);
-    useDocumentsStore.setState({ documents: [] }, true);
-    usePlacesStore.setState({ places: [], locationSharing: {} }, true);
-    usePermissionsStore.setState({ roles: {}, auditLog: [] }, true);
+    useHealthStore.setState({ healthData: {} });
+    useFinanceStore.setState({ income: [], expenses: [], budget: { total: 0, categories: {} }, assets: [], liabilities: [], goals: [] });
+    useEducationStore.setState({ educationData: {} });
+    useDocumentsStore.setState({ documents: [] });
+    usePlacesStore.setState({ places: [], locationSharing: {} });
+    usePermissionsStore.setState({ roles: {}, auditLog: [] });
 
     seedDemoData({
       familyStore: useFamilyStore,
