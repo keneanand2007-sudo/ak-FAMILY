@@ -32,7 +32,7 @@ export default function CreateFamily({ onFamilyCreated }) {
   }
 
   function handleDemoData() {
-    useFamilyStore.setState({ family: null, members: [] }, true);
+    useFamilyStore.setState({ family: null, members: [] });
     useHealthStore.setState({ healthData: {} }, true);
     useFinanceStore.setState({ income: [], expenses: [], budget: { total: 0, categories: {} }, assets: [], liabilities: [], goals: [] }, true);
     useEducationStore.setState({ educationData: {} }, true);
